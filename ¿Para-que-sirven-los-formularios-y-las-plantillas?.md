@@ -1,3 +1,2 @@
-Un formulario es un documento, ya sea físico o digital , diseñado con el propósito de que el usuario introduzca datos estructurados (nombre, apellidos, dirección, etc) en las zonas del documento destinadas a ese propósito, para ser almacenados y procesados posteriormente.
-
-En informática, un formulario consta de un conjunto de campos de datos solicitados por un determinado programa, los cuales se almacenarán para su procesamiento y posterior uso. Cada campo debe albergar un dato específico, por ejemplo, el campo "Nombre" debe rellenarse con un nombre personal; el campo "Fecha de nacimiento" debe aceptar una fecha válida, etc.
+Un formulario es un documento en el que un usuario introduce datos. Consta de un conjunto de campos donde se le solicitan unos datos. por ejemplo edad, sexo, correo electrónico, nombre, apellidos etc. Luego, estos datos son almacenados y procesados. 
+Una plantilla es un interfaze donde se nos guía y construye un esquema predefinido. Con esto se consigue que una persona sin unos grandes conocimientos informáticos, siguiendo una plantilla, puede llegar no sólo a colgar contenidos en una web, sino también a crearla.
