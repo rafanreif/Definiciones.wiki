@@ -1,1 +1,0 @@
-Un CMS es un sistema gestor de contenidos. Es un interface con el que controlas una o varias bases de datos. Se utiliza principalmente para dar servicio a una persona que no tiene una base informática, por medio de una plantilla muy fácil de utilizar y de entender para poder colgar contenidos en una página web fácilmente.
