@@ -1,0 +1,1 @@
+El Guithub es una aplicación donde se alojan programas y apuntes informáticos. Es el servicio más elegido entre los proyectos de software libre. Otras aplicaciones similares son el jquery , reddit, sparkle o el wrl. 
