@@ -1,0 +1,1 @@
+Un servidor es un proveedor de servicios o de recursos, mientras que un cliente es al que el servidor ofrece la respuesta, ya sea mediante la petición de un buscador de internet o de un correo electrónico.
