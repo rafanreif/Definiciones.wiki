@@ -1,0 +1,2 @@
+Un terminal es una consola por la cual nos podemos poner en contacto con el ordenador por medio de unos comandos. Sería un dispositivo que forma parte del Hardware de un ordenador, en la que su función es la de ingresar o mostrar los datos. Algunos tipos son los terminales tontos, se llaman así porque no pueden procesar ni almacenar datos, al contrario que los terminales inteligentes. Otros tipos de terminales son los gráficos y de texto.
+
