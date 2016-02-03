@@ -1,0 +1,1 @@
+Es un marco de trabajo donde se gestiona la información de forma estructurada, para luego poder manejarla, almacenarla y recuperarla, luego se convierten habitualmente en una base de datos, con el que se desarrolla una aplicación. O sea que lo que pretende un Framework es estructurar y normalizar la información. Algunos frameworks son el Ruby on Rails, o el Struts.
